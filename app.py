@@ -4,11 +4,10 @@ from pathlib import Path
 
 st.set_page_config(
     page_title="Meu Portfólio",
-    page_icon="",
+    page_icon=" ",
     layout="wide"
 )
 
-# Estilização da página
 st.markdown("""
 <style>
     .stApp {
@@ -59,13 +58,11 @@ st.markdown("""
 </style>
 """, unsafe_allow_html=True)
 
-# Cabeçalho
 st.title("Meu Portfólio")
 st.write("Estudante de Técnico em Informática")
 
 st.divider()
 
-# Apresentação pessoal
 col1, col2 = st.columns([1, 3])
 
 with col1:
@@ -87,7 +84,6 @@ with col2:
 
 st.divider()
 
-# Formação acadêmica
 st.header("Formação acadêmica")
 
 col1, col2 = st.columns(2)
@@ -108,7 +104,6 @@ with col2:
 
 st.divider()
 
-# Habilidades e interesses
 st.header("Habilidades e interesses")
 
 col1, col2 = st.columns(2)
@@ -138,7 +133,6 @@ with col2:
 
 st.divider()
 
-# Formulário do visitante
 st.header("Conheça o visitante")
 st.write("Preencha as informações abaixo.")
 
@@ -170,7 +164,6 @@ if enviar:
 
 st.divider()
 
-# Calculadora
 st.header("Calculadora")
 st.write("Utilize a calculadora para realizar operações matemáticas.")
 
@@ -209,5 +202,4 @@ if st.button("Calcular"):
 
 st.divider()
 
-# Rodapé
 st.caption("Portfólio pessoal | Técnico em Informática")
